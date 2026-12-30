@@ -1,0 +1,191 @@
+{
+ "men": {
+  "latest": {
+   "name": "Tour of Guangxi",
+   "country": "CHN",
+   "start": "2026-10-13",
+   "end": "2026-10-18",
+   "stage_race": true,
+   "overall": [
+    {
+     "rank": 1,
+     "name": "WIDAR",
+     "nat": "BEL",
+     "time": "22:22:45",
+     "gap": "22:22:45"
+    },
+    {
+     "rank": 2,
+     "name": "PIDCOCK",
+     "nat": "GBR",
+     "time": "+09",
+     "gap": "+0:09"
+    },
+    {
+     "rank": 3,
+     "name": "BARRE",
+     "nat": "FRA",
+     "time": "+16",
+     "gap": "+0:16"
+    }
+   ],
+   "stage": "Stage 6",
+   "stage_top": [
+    {
+     "rank": 1,
+     "name": "WIDAR",
+     "nat": "BEL",
+     "time": "3:39:05",
+     "gap": "3:39:05"
+    },
+    {
+     "rank": 2,
+     "name": "PIDCOCK",
+     "nat": "GBR",
+     "time": "+06",
+     "gap": "+0:06"
+    },
+    {
+     "rank": 3,
+     "name": "BARRE",
+     "nat": "FRA",
+     "time": "+10",
+     "gap": "+0:10"
+    }
+   ],
+   "final": true
+  },
+  "next": [
+   {
+    "name": "Tour Down Under",
+    "country": "AUS",
+    "start": "2027-01-19",
+    "end": "2027-01-24",
+    "stage_race": true
+   },
+   {
+    "name": "Cadel Evans Race",
+    "country": "AUS",
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "stage_race": false
+   },
+   {
+    "name": "UAE Tour",
+    "country": "UAE",
+    "start": "2027-02-15",
+    "end": "2027-02-21",
+    "stage_race": true
+   },
+   {
+    "name": "Omloop Nieuwsblad",
+    "country": "BEL",
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "stage_race": false
+   },
+   {
+    "name": "Strade Bianche",
+    "country": "ITA",
+    "start": "2027-03-06",
+    "end": "2027-03-06",
+    "stage_race": false
+   }
+  ]
+ },
+ "women": {
+  "latest": {
+   "name": "Chongming Island",
+   "country": "CHN",
+   "start": "2026-10-09",
+   "end": "2026-10-11",
+   "stage_race": true,
+   "overall": [
+    {
+     "rank": 1,
+     "name": "WIEBES",
+     "nat": "NED",
+     "time": "8:17:17",
+     "gap": "8:17:17"
+    },
+    {
+     "rank": 2,
+     "name": "GILLESPIE",
+     "nat": "IRL",
+     "time": "8:17:32",
+     "gap": "+0:15"
+    },
+    {
+     "rank": 3,
+     "name": "COPPONI",
+     "nat": "FRA",
+     "time": "8:17:43",
+     "gap": "+0:26"
+    }
+   ],
+   "stage": "Stage 3",
+   "stage_top": [
+    {
+     "rank": 1,
+     "name": "WIEBES",
+     "nat": "NED",
+     "time": "2:32:34",
+     "gap": "2:32:34"
+    },
+    {
+     "rank": 2,
+     "name": "GILLESPIE",
+     "nat": "IRL",
+     "time": "2:32:34",
+     "gap": "s.t."
+    },
+    {
+     "rank": 3,
+     "name": "TANG",
+     "nat": "CHN",
+     "time": "2:32:34",
+     "gap": "s.t."
+    }
+   ],
+   "final": true
+  },
+  "next": [
+   {
+    "name": "Tour Down Under",
+    "country": "AUS",
+    "start": "2027-01-22",
+    "end": "2027-01-24",
+    "stage_race": true
+   },
+   {
+    "name": "Cadel Evans Race",
+    "country": "AUS",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "stage_race": false
+   },
+   {
+    "name": "UAE Tour",
+    "country": "UAE",
+    "start": "2027-02-03",
+    "end": "2027-02-06",
+    "stage_race": true
+   },
+   {
+    "name": "Omloop Nieuwsblad",
+    "country": "BEL",
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "stage_race": false
+   },
+   {
+    "name": "Strade Bianche",
+    "country": "ITA",
+    "start": "2027-03-06",
+    "end": "2027-03-06",
+    "stage_race": false
+   }
+  ]
+ },
+ "updated": "2026-12-30T01:18Z"
+}
