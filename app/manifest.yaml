@@ -1,0 +1,10 @@
+---
+id: uci-leaderboard
+name: UCI Leaderboard
+summary: Pro cycling results
+desc: Shows the top three from the latest men's and women's UCI WorldTour races, and counts down to the next ones.
+author: Harv3yUpdyk3
+category: sports
+tags:
+  - cycling
+  - sports
