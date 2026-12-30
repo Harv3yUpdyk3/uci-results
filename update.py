@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reads the UCI website and writes uci.json for the Tronbyt app.
 
-Usage: python3 update.py OUT.json [--today YYYY-MM-DD]
+Usage: python3 update.py uci.json [--today YYYY-MM-DD]
 Standard library only. If anything goes wrong the old file is left alone, so
 the display keeps its last good results. A brief UCI outage only warns; a
 changed page or a refused request fails, so that someone looks.
