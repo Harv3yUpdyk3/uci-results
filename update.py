@@ -257,6 +257,9 @@ def main():
     ap.add_argument("--today", type=dt.date.fromisoformat, default=dt.datetime.now(dt.timezone.utc).date())
     a = ap.parse_args()
     data = build(a.today)
+    # Changes once a month, so the file is saved at least that often. GitHub
+    # stops scheduled jobs after 60 days without a commit, and winter is longer.
+    data["month"] = a.today.strftime("%Y-%m")
     try:
         old = json.load(open(a.out))
         old.pop("updated", None)
